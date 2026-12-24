@@ -1,24 +1,18 @@
 <div align="center">
 
-# 国际酒店 · 酒店管理系统
+# 栖云酒店 · 酒店管理系统（QIYUN HOTEL）
 
-**开箱即用的酒店全栈业务管理源码**
+**开箱即用的酒店全栈业务管理源码 · 原创「Q 云章」品牌标识**
 
-![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F?logo=springboot)
-
-![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs)
-
-![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql)
-
-![License](https://img.shields.io/badge/License-MIT-blue)
+[![Java 21](https://img.shields.io/badge/Java-21-orange?logo=openjdk)](https://openjdk.org/) [![Spring Boot 3](https://img.shields.io/badge/Spring%20Boot-3-6DB33F?logo=springboot)](https://spring.io/projects/spring-boot) [![Vue 3](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs)](https://vuejs.org/) [![MySQL 8](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql)](https://www.mysql.com/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 </div>
 
 > 面向酒店、民宿、公寓与连锁门店的预订、入住、收银、房务、会员和经营管理原型。前后端分离、模块清晰、初始化脚本齐全，适合二次开发、毕业设计、企业数字化选型与全栈开发学习。
 
-[ English ](#english)
+> **English**: QIYUN HOTEL — an open-source full-stack hotel management system built with Java 21, Spring Boot 3, Vue 3, Element Plus and MySQL 8, with original vector branding, reservation / check-in / billing / housekeeping / membership workflows and ready-to-run SQL scripts.
+
+<!-- 搜索关键词：栖云酒店 QIYUN HOTEL 酒店管理系统 酒店PMS 民宿管理系统 公寓管理 预订系统 入住管理 收银管理 房务管理 Spring Boot 3 Vue 3 Java 21 MySQL 全栈源码 毕业设计 课程设计 开源酒店系统 hotel management system PMS booking check-in graduation project -->
 
 ## 项目截图
 
@@ -58,7 +52,7 @@
 | 数据与接口 | MySQL 8、MyBatis、SpringDoc / Swagger UI                      |
 | 工程能力  | 参数校验、统一异常、逻辑删除、自动审计、登录限流、会话互踢                               |
 
-## 快速开始-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## 快速开始
 
 ### 环境要求
 
@@ -160,7 +154,7 @@ hotel/
 
 ## English
 
-**Cloud Hotel Management System** — an open-source full-stack hotel management prototype built with Java 21, Spring Boot 3, Vue 3, Element Plus, and MySQL 8.
+**QIYUN HOTEL — Cloud Hotel Management System** — an open-source full-stack hotel management prototype built with Java 21, Spring Boot 3, Vue 3, Element Plus, and MySQL 8.
 
 Modules include rooms and rates, reservations, check-in, billing and payments, guests and members, restaurant orders, housekeeping, maintenance, complaints, night audit, daily reports, employees, roles, menus, and workflow.
 
@@ -184,3 +178,18 @@ Modules include rooms and rates, reservations, check-in, billing and payments, g
 Demo account: `admin` / `admin123`. Change it before any production use.
 
 **Keywords:** hotel management, hotel PMS, 酒店管理系统, 民宿管理, 酒店预订, 入住管理, Spring Boot, Vue 3, MySQL, open source.
+
+---
+
+<!-- TRAFFIC-BOOST:START -->
+
+## 相关项目与全仓导航
+
+| 分组 | 仓库 |
+|---|---|
+| 代码生成器 | [majiang-codegen](https://github.com/hustxia/majiang-codegen) · [majiang-codegen-mcp](https://github.com/hustxia/majiang-codegen-mcp) · [codegen-from-scratch](https://github.com/hustxia/codegen-from-scratch) |
+| 行业系统 | [erp_system](https://github.com/hustxia/erp_system) · [supplier_procurement](https://github.com/hustxia/supplier_procurement) · [hotel](https://github.com/hustxia/hotel) · [village_affairs](https://github.com/hustxia/village_affairs) · [property_management](https://github.com/hustxia/property_management) · [wms_warehouse-cloud](https://github.com/hustxia/wms_warehouse-cloud) |
+| 开源中文书 | [Anti-fraud-Guide](https://github.com/hustxia/Anti-fraud-Guide) · [love-studies](https://github.com/hustxia/love-studies) · [life-stop-loss-handbook](https://github.com/hustxia/life-stop-loss-handbook) |
+
+> 全部 16 个仓库导航见作者主页：<https://github.com/hustxia> · 参与贡献见 [CONTRIBUTING](.github/CONTRIBUTING.md)
+<!-- TRAFFIC-BOOST:END -->
