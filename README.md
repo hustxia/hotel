@@ -71,7 +71,7 @@ hotel_management-server/db/init_sys_user.sql
 hotel_management-server/db/init_sys_flow.sql
 hotel_management-server/db/dict.sql
 hotel_management-server/db/init_menu.sql
-hotel_management-server/d--------------------------------b--------------/----init_seed.sql
+hotel_management-server/db/init_seed.sql
 ```
 
 ### 2. 配置并启动后端
