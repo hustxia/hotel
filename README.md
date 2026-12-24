@@ -58,8 +58,7 @@
 | 数据与接口 | MySQL 8、MyBatis、SpringDoc / Swagger UI                      |
 | 工程能力  | 参数校验、统一异常、逻辑删除、自动审计、登录限流、会话互踢                               |
 
-## 快速开始-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
+## 快速开始
 ### 环境要求
 
 - JDK 21+
@@ -77,7 +76,7 @@ hotel_management-server/db/init_sys_user.sql
 hotel_management-server/db/init_sys_flow.sql
 hotel_management-server/db/dict.sql
 hotel_management-server/db/init_menu.sql
-hotel_management-server/d--------------------------------b--------------/----init_seed.sql
+hotel_management-server/db/----init_seed.sql
 ```
 
 ### 2. 配置并启动后端
