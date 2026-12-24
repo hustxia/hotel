@@ -3,8 +3,8 @@
     <!-- 仓储风格：左侧常驻树形菜单，一级=业务域，二级=功能页面 -->
     <aside class="sidebar" :class="{ 'is-collapsed': collapsed }">
       <div class="logo-bar">
-        <div class="brand-mark">h</div>
-        <div v-show="!collapsed" class="logo-text">云栖国际酒店</div>
+        <img class="brand-mark" src="/branding/qiyun-hotel-symbol-reverse.svg" alt="栖云酒店标识" />
+        <div v-show="!collapsed" class="logo-text">栖云酒店</div>
       </div>
 
       <div v-show="!collapsed" class="menu-search">
@@ -197,8 +197,8 @@ export default {
 
 <style>
 :root {
-  --app-primary: #e1251b;
-  --el-color-primary: #e1251b;
+  --app-primary: #176B5B;
+  --el-color-primary: #176B5B;
   --el-color-primary-light-3: color-mix(in srgb, var(--el-color-primary) 70%, white);
   --el-color-primary-light-5: color-mix(in srgb, var(--el-color-primary) 50%, white);
   --el-color-primary-light-7: color-mix(in srgb, var(--el-color-primary) 30%, white);
@@ -212,22 +212,17 @@ export default {
 .sidebar {
   position: relative; z-index: 20; flex: 0 0 230px; width: 230px;
   display: flex; flex-direction: column; color: #b9c4dc;
-  background: linear-gradient(180deg, #16213c 0%, #111a31 100%);
-  box-shadow: 2px 0 16px rgba(10, 18, 38, 0.12);
+  background: linear-gradient(180deg, #176B5B 0%, #0F4F43 100%);
+  box-shadow: 2px 0 16px rgba(10, 38, 32, 0.12);
   transition: width 0.2s ease, flex-basis 0.2s ease;
 }
 .sidebar.is-collapsed { flex-basis: 64px; width: 64px; }
 .logo-bar {
   height: 62px; flex: 0 0 62px; display: flex; align-items: center; gap: 10px;
-  padding: 0 16px; border-bottom: 1px solid rgba(255,255,255,0.06); overflow: hidden;
+  padding: 0 16px; border-bottom: 1px solid rgba(255,255,255,0.12); overflow: hidden;
 }
-.logo-mark {
-  flex: 0 0 32px; width: 32px; height: 32px; border-radius: 10px;
-  display: flex; align-items: center; justify-content: center;
-  background: linear-gradient(135deg, #6d8bff, var(--app-primary)); color: #fff;
-  font-size: 15px; font-weight: 700; box-shadow: 0 4px 12px rgba(79,70,229,0.35);
-}
-.logo-text { font-size: 15px; font-weight: 600; color: #fff; white-space: nowrap; letter-spacing: 0.6px; }
+.brand-mark { flex: 0 0 34px; width: 34px; height: 34px; }
+.logo-text { font-family: 'Noto Serif SC','Source Han Serif SC','Songti SC',serif; font-size: 16px; font-weight: 600; color: #fff; white-space: nowrap; letter-spacing: 2px; }
 .menu-search { padding: 14px 12px 4px; }
 .menu-search .el-input__wrapper {
   background: rgba(255,255,255,0.07); box-shadow: none !important;
@@ -249,12 +244,12 @@ export default {
   transition: background .16s ease, color .16s ease; white-space: nowrap;
 }
 .menu-home:hover, .group-title:hover { background: rgba(255,255,255,0.07); color: #fff; }
-.menu-home.is-active { background: var(--app-primary); color: #fff; box-shadow: 0 4px 12px rgba(79,70,229,0.28); }
-.group-title.is-active { color: #fff; background: rgba(79,70,229,0.22); }
+.menu-home.is-active { background: var(--app-primary); color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.16); }
+.group-title.is-active { color: #fff; background: rgba(216,189,132,0.18); }
 .group-title.is-open { color: #fff; }
 .sidebar.is-collapsed .menu-home, .sidebar.is-collapsed .group-title { justify-content: center; padding: 0; }
-.group-icon { flex: 0 0 18px; font-size: 16px; color: #8ea4d4; }
-.group-title.is-active .group-icon { color: #b9c6ff; }
+.group-icon { flex: 0 0 18px; font-size: 16px; color: #B9D3CA; }
+.group-title.is-active .group-icon { color: #D8BD84; }
 .group-text { flex: 1; overflow: hidden; text-overflow: ellipsis; }
 .group-count {
   font-size: 10px; min-width: 18px; text-align: center; padding: 1px 4px;
@@ -268,10 +263,10 @@ export default {
   margin-bottom: 1px; border-radius: 7px; font-size: 12.5px; color: #93a2c4;
   cursor: pointer; transition: background .14s ease, color .14s ease;
 }
-.child-dot { width: 4px; height: 4px; border-radius: 50%; background: #5c6d97; flex: 0 0 4px; }
+.child-dot { width: 4px; height: 4px; border-radius: 50%; background: #6B9488; flex: 0 0 4px; }
 .child-text { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .child-item:hover { background: rgba(255,255,255,0.06); color: #e8eefb; }
-.child-item.is-active { background: rgba(255,255,255,0.96); color: #3730a3; font-weight: 600; }
+.child-item.is-active { background: rgba(255,255,255,0.96); color: #176B5B; font-weight: 600; }
 .child-item.is-active .child-dot { background: var(--app-primary); }
 .empty-tip { padding: 16px 12px; font-size: 12px; color: #8494b5; text-align: center; }
 .collapse-bar {
@@ -290,7 +285,7 @@ export default {
 .header-left { display: flex; align-items: center; gap: 11px; }
 .crumb-home {
   width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center;
-  background: #eef2ff; color: var(--app-primary); font-size: 14px;
+  background: #E6F1ED; color: var(--app-primary); font-size: 14px;
 }
 .crumbs { font-size: 13px; }
 .header-right { display: flex; align-items: center; gap: 14px; font-size: 12.5px; color: #77839a; }
@@ -309,8 +304,8 @@ export default {
 .user-chip { display: flex; align-items: center; gap: 8px; cursor: pointer; }
 .avatar {
   width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  background: linear-gradient(135deg, #818cf8, var(--app-primary)); color: #fff;
-  font-size: 12px; font-weight: 600; box-shadow: 0 3px 8px rgba(79,70,229,0.25);
+  background: linear-gradient(135deg, #C6A15B, var(--app-primary)); color: #fff;
+  font-size: 12px; font-weight: 600; box-shadow: 0 3px 8px rgba(23,107,91,0.2);
 }
 .user-name { color: #2d3748; font-weight: 500; }
 .user-caret { font-size: 10px; color: #a5aec0; }

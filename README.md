@@ -4,11 +4,15 @@
 
 **开箱即用的酒店全栈业务管理源码**
 
-[![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)](https://www.java.com/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F?logo=springboot)](https://spring.io/projects/spring-boot)
-[![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs)](https://vuejs.org/)
-[![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql)](https://www.mysql.com/)
-[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F?logo=springboot)
+
+![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs)
+
+![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql)
+
+![License](https://img.shields.io/badge/License-MIT-blue)
 
 </div>
 
@@ -18,23 +22,23 @@
 
 ## 项目截图
 
-| 登录页 | 经营工作台 |
-|---|---|
+| 登录页                              | 经营工作台                                  |
+| -------------------------------- | -------------------------------------- |
 | ![登录页](docs/images/01-login.png) | ![经营工作台](docs/images/02-dashboard.png) |
 
 工作台覆盖出租率、房费收入、营业总收入、ADR / RevPAR、实时房态、在住客人、今日预抵与待办事项。
 
 ## 核心功能
 
-| 业务域 | 已实现能力 |
-|---|---|
-| 客房与房价 | 酒店、楼栋、房型、房间、房价、换房管理 |
+| 业务域   | 已实现能力                    |
+| ----- | ------------------------ |
+| 客房与房价 | 酒店、楼栋、房型、房间、房价、换房管理      |
 | 预订与入住 | 预订及预订房间、入住单、入住客人、渠道、协议客户 |
-| 收银与账务 | 账单、账单明细、收款、退款、迷你吧消费 |
-| 会员与客户 | 客人档案、会员、会员等级、协议客户 |
-| 餐饮服务 | 餐饮订单及订单明细 |
-| 房务与运营 | 保洁任务、维修工单、失物招领、投诉、班次 |
-| 经营分析 | 每日营业报表、夜审、首页经营指标 |
+| 收银与账务 | 账单、账单明细、收款、退款、迷你吧消费      |
+| 会员与客户 | 客人档案、会员、会员等级、协议客户        |
+| 餐饮服务  | 餐饮订单及订单明细                |
+| 房务与运营 | 保洁任务、维修工单、失物招领、投诉、班次     |
+| 经营分析  | 每日营业报表、夜审、首页经营指标         |
 | 组织与权限 | 员工、用户、角色、菜单、数据字典、流程定义与任务 |
 
 ### 不只是 CRUD
@@ -47,14 +51,14 @@
 
 ## 技术栈
 
-| 层次 | 技术 |
-|---|---|
-| 后端 | Java 21、Spring Boot 3、MyBatis-Plus、Spring Security 基座、Maven |
-| 前端 | Vue 3、Element Plus、Vite 5、Vue Router、Vuex、Axios |
-| 数据与接口 | MySQL 8、MyBatis、SpringDoc / Swagger UI |
-| 工程能力 | 参数校验、统一异常、逻辑删除、自动审计、登录限流、会话互踢 |
+| 层次    | 技术                                                          |
+| ----- | ----------------------------------------------------------- |
+| 后端    | Java 21、Spring Boot 3、MyBatis-Plus、Spring Security 基座、Maven |
+| 前端    | Vue 3、Element Plus、Vite 5、Vue Router、Vuex、Axios             |
+| 数据与接口 | MySQL 8、MyBatis、SpringDoc / Swagger UI                      |
+| 工程能力  | 参数校验、统一异常、逻辑删除、自动审计、登录限流、会话互踢                               |
 
-## 快速开始
+## 快速开始-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### 环境要求
 
@@ -73,7 +77,7 @@ hotel_management-server/db/init_sys_user.sql
 hotel_management-server/db/init_sys_flow.sql
 hotel_management-server/db/dict.sql
 hotel_management-server/db/init_menu.sql
-hotel_management-server/db/init_seed.sql
+hotel_management-server/d--------------------------------b--------------/----init_seed.sql
 ```
 
 ### 2. 配置并启动后端

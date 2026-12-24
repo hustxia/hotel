@@ -3,7 +3,7 @@
     <div class="head">
       <div>
         <h2>今日营业概览</h2>
-        <p class="sub">云栖国际酒店 · {{ today }} · 数据来自营业日报与实时房态</p>
+        <p class="sub">栖云酒店 · {{ today }} · 数据来自营业日报与实时房态</p>
       </div>
       <div class="head-actions">
         <el-button size="small" @click="loadAll" :loading="loading">刷新</el-button>

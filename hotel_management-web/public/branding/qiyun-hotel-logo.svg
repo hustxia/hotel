@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">栖云酒店横版标识</title>
+  <desc id="desc">左侧 Q 云图形，右侧栖云酒店中英文字标。</desc>
+  <g transform="translate(20 20) scale(.508)">
+    <path d="M256 78a168 168 0 1 0 116.7 47.9" fill="none" stroke="#176B5B" stroke-width="38" stroke-linecap="round"/>
+    <path d="M330 339l75 75" fill="none" stroke="#176B5B" stroke-width="38" stroke-linecap="round"/>
+    <path d="M167 275c-28 0-39-36-16-51-9-29 22-53 47-39 13-34 61-36 78-5 32-12 61 17 49 45 26 16 16 50-10 50H167Z" fill="#F7F4EE" stroke="#176B5B" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="323" cy="172" r="13" fill="#C6A15B"/>
+  </g>
+  <text x="318" y="137" fill="#176B5B" font-family="'Noto Serif SC','Source Han Serif SC','Songti SC',serif" font-size="86" font-weight="600" letter-spacing="10">栖云酒店</text>
+  <path d="M322 168h382" stroke="#C6A15B" stroke-width="2"/>
+  <text x="322" y="208" fill="#6B756F" font-family="Arial,sans-serif" font-size="24" letter-spacing="10">QIYUN HOTEL</text>
+  <text x="706" y="206" fill="#8B918C" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" letter-spacing="2">栖于云间 · 安心归处</text>
+</svg>
