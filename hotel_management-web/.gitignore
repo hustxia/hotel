@@ -8,3 +8,4 @@ logs/
 .gen-artifacts/
 .gen-verify/
 .gen-backup/
+*.miora
